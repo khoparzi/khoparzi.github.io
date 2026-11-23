@@ -1,6 +1,6 @@
 # Abhinay Khoparzi — Personal Website & Algorithmic Arts Portfolio
 
-The personal website and algorithmic arts portfolio of **Abhinay Khoparzi** (Creative Technologist, Algorave Artist, Livecoder, and Video Producer), hosted at [khoparzi.com](https://khoparzi.com) / [khoparzi.github.io](https://khoparzi.github.io).
+The personal website and algorithmic arts portfolio of **Abhinay Khoparzi** (Filmmaker, Musician, Creative Technologist, and Livecoder), hosted at [khoparzi.com](https://khoparzi.com) / [khoparzi.github.io](https://khoparzi.github.io).
 
 ## Design & Architecture
 
