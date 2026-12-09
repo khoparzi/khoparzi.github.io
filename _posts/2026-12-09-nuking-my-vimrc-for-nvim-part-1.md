@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Nuking an eight-year-old vimrc (nvimGemini, part 1)"
+title: "Nuking an eight-year-old vimrc (nvim, part 1)"
 date: "2026-12-09 18:00:00 +0530"
 tags: [neovim, vim, macos, livecoding, dotfiles]
 ---
