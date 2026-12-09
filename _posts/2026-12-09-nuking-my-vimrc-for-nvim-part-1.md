@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Nuking an eight-year-old vimrc (nvim, part 1)"
-date: "2026-12-09 18:00:00 +0530"
+date: "2026-12-10 18:00:00 +0530"
 tags: [neovim, vim, macos, livecoding, dotfiles]
 ---
 
@@ -31,13 +31,13 @@ I want to save the full post-mortem on that agentic experiment for a dedicated p
 
 ### Writing `AGENTS.md` before writing Lua (and keeping a short leash)
 
-Before creating `init.lua` or installing `lazy.nvim`, the very first commit in the repo (`ca2294b`, November 14) was `AGENTS.md`. After three decades of writing software, if I'm going to let an AI coding assistant touch my daily driver editor, it doesn't get free rein—not in the shell, and not in git. Every command execution gets approved by hand, every diff gets reviewed manually before a single `git commit`, and `AGENTS.md` laid out the ground rules up front:
+Before creating `init.lua` or installing `lazy.nvim`, the very first commit in the repo was `AGENTS.md`. After three decades of writing software, if I'm going to let an AI coding assistant touch my daily driver editor, it doesn't get free rein—not in the shell, and not in git. Every command execution gets approved by hand, every diff gets reviewed manually before a single `git commit`, and `AGENTS.md` laid out the ground rules up front:
 
 - **macOS ergonomics without OS gymnastics**: `Option+Enter` (`<M-CR>`), `Shift+Enter` (`<S-CR>`), and `Ctrl+Enter` (`<C-CR>`) need to work out of the box in both Normal and Insert mode, and `clipboard = "unnamedplus"` needs to talk directly to `pbcopy`/`pbpaste`.
 - **Strict filetype isolation**: Live-coding eval shortcuts never go in global `keymaps.lua`. Everything specific to SuperCollider, TidalCycles, Strudel, or Rust lives in `after/ftplugin/<filetype>.lua` with buffer-local mappings.
 - **Zero unsolicited AI noise during a set**: I wired up `milanglacier/minuet-ai.nvim` (supporting Google Gemini and local Ollama FIM via `http://localhost:11434/v1/completions`), *specifically* with `virtualtext.auto_trigger_ft = {}`. If I want a suggestion, I ask for it manually with `<M-y>`. The last thing anyone needs while live-coding—or while trying to actually think through code—is an autocomplete ghost yelling over their shoulder.
 
-Three days later (`be6c3b0` through `57067dc` on November 17), the core structure landed: `lazy.nvim`, `gruvbox.nvim` (later switched to transparent mode), `telescope.nvim`, `Comment.nvim`, `vim-repeat`, `vim-fugitive`, `gitsigns.nvim`, `nvim-cmp` + `LuaSnip`, and Neovim 0.11's native `vim.lsp.config` / `vim.lsp.enable` instead of the deprecated `lspconfig.setup()` pattern.
+Three days later, the core structure landed: `lazy.nvim`, `gruvbox.nvim` (later switched to transparent mode), `telescope.nvim`, `Comment.nvim`, `vim-repeat`, `vim-fugitive`, `gitsigns.nvim`, `nvim-cmp` + `LuaSnip`, and Neovim 0.11's native `vim.lsp.config` / `vim.lsp.enable` instead of the deprecated `lspconfig.setup()` pattern.
 
 And then reality immediately started poking holes in it.
 
@@ -45,7 +45,7 @@ And then reality immediately started poking holes in it.
 
 If you live-code on macOS in a terminal, half your battle is just convincing the OS and the terminal emulator to hand Neovim the keys you actually pressed.
 
-Modern terminals like **Ghostty**, **Kitty**, and **WezTerm** implement the Kitty keyboard protocol (CSI u), which passes `<M-CR>`, `<S-CR>`, and `<C-CR>` cleanly. If you're in iTerm2 or Terminal.app, you still have to flip the Option-as-Esc+/Meta switch.
+Modern terminals like **Ghostty**, **Kitty**, and **cmux** implement the Kitty keyboard protocol (CSI u), which passes `<M-CR>`, `<S-CR>`, and `<C-CR>` cleanly. If you're in iTerm2 or Terminal.app, you still have to flip the Option-as-Esc+/Meta switch.
 
 Even then, two subtle bugs bit me almost immediately:
 
