@@ -45,7 +45,7 @@ And then reality immediately started poking holes in it.
 
 If you live-code on macOS in a terminal, half your battle is just convincing the OS and the terminal emulator to hand Neovim the keys you actually pressed.
 
-Modern terminals like **[Ghostty](https://ghostty.org)**, **[Kitty](https://sw.kovidgoyal.net/kitty/)**, and **[Cmux](https://cmux.com)** implement the Kitty keyboard protocol (CSI u), which passes `<M-CR>`, `<S-CR>`, and `<C-CR>` cleanly. If you're in [iTerm2](https://iterm2.com) or Terminal.app, you still have to flip the Option-as-Esc+/Meta switch.
+Modern terminals like **[Ghostty](https://ghostty.org)**, **[Kitty](https://sw.kovidgoyal.net/kitty/)**, and **[Cmux](https://cmux.com)** implement the Kitty keyboard protocol (CSI u), which passes `<M-CR>`, `<S-CR>`, and `<C-CR>` cleanly. If you're in [iTerm2](https://iterm2.com) or Terminal.app, you still have to flip the Option-as-Esc+/Meta switch. I also use the `keybind = cmd+u=toggle_background_opacity` in my Ghostty config to switch between transparent and opaque mode with a `Command + u` shortcut. You do have to set `background-opacity` to a number lesser than 1 (man, this feels like PHP in the 90s again with inconsistently named functions and ini options)
 
 Even then, two subtle bugs bit me almost immediately:
 
