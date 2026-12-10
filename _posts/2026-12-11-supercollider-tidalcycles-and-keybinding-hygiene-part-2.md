@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "SuperCollider, TidalCycles, and stopping my keymaps from fighting each other (nvimGemini, part 2)"
+title: "SuperCollider, TidalCycles, and stopping my keymaps from fighting each other (nvim, part 2)"
 date: "2026-12-11 18:00:00 +0530"
 tags: [neovim, supercollider, tidalcycles, livecoding, lua]
 ---
