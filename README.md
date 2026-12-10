@@ -43,6 +43,8 @@ The site will be available at `http://localhost:8080` (and on your local network
   date: 2026-06-06
   description: "Brief summary of post"
   tags: ["livecoding", "algorave"]
+  draft: false # Optional: set true (or published: false) to hide in production builds
   ---
   ```
+  - **Drafts & Scheduled Posts**: Posts marked `draft: true` / `published: false` or with a future `date` are excluded from `npm run build` (and CI deployments), while remaining visible during local `npm start` / `npm run dev` sessions for layout and preview checks. Publishing a scheduled post on or after its `date` only requires a new push (or re-running the GitHub Actions workflow).
 - **Gigs / Performances**: Update `_data/gigs.csv` (`date, name, location, link`). The table on `/gigs/` automatically renders upcoming performances in chronological order followed by past events in reverse chronological order.
