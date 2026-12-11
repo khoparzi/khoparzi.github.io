@@ -5,7 +5,7 @@ date: "2026-12-11 18:00:00 +0530"
 tags: [neovim, supercollider, tidalcycles, livecoding, lua]
 ---
 
-Once the base Neovim setup and macOS modifier keys were behaving ([part 1](/2026-12-10-nuking-my-vimrc-for-nvim-gemini-part-1/)), the real test was getting SuperCollider and TidalCycles running cleanly in the same editor.
+Once the base Neovim setup and macOS modifier keys were behaving ([part 1](/2026-12-10-nuking-my-vimrc-for-nvim-part-1/)), the real test was getting SuperCollider and TidalCycles running cleanly in the same editor.
 
 In my old `~/.vimrc`, keymaps for both lived side by side in global scope—one `au Filetype supercollider` block fighting `noremap <M-CR>` and `inoreabbr` hacks. This time around, every live-coding language gets its own `after/ftplugin/<filetype>.lua` with `buffer = 0`, so SuperCollider shortcuts never leak into Tidal buffers and vice versa.
 

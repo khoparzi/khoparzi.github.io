@@ -51,4 +51,4 @@ I'll leave the stories about how this setup behaves in front of an actual room a
 
 ---
 
-In the final post, I'll look at the side branches—Strudel, LÖVE2D, and Rust—and what stuck once the dust settled: [part 4](/2026-12-09-strudel-love2d-rust-and-what-sticks-part-4/).
+In the final post, I'll look at the side branches—Strudel, LÖVE2D, and Rust—and what stuck once the dust settled: [part 4](/2026-12-15-strudel-love2d-rust-and-what-sticks-part-4/).
