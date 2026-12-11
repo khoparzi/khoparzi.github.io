@@ -80,4 +80,4 @@ It's a pretty neat illustration of why fragmented Neovim docs trip up both human
 
 ---
 
-With the base editor, macOS keys, and Treesitter finally behaving, the real work was getting SuperCollider and TidalCycles into the same editor without their keymaps—or hallucinated plugin APIs—fighting each other. That's coming up soon (for real this time).
+With the base editor, macOS keys, and Treesitter finally behaving, the real work was getting SuperCollider and TidalCycles into the same editor without their keymaps—or hallucinated plugin APIs—fighting each other. That's [part 2](/2026-12-09-supercollider-tidalcycles-and-keybinding-hygiene-part-2/).

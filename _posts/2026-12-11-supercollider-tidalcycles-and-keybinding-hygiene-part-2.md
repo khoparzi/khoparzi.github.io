@@ -53,4 +53,4 @@ I spun up a `tidal-mrreason` branch to give a fresh try to [`MrReason/tidal.nvim
 
 ---
 
-With both SuperCollider and TidalCycles talking cleanly inside Neovim, the next logical thing was letting Neovim talk to the rest of the room over OSC. That's [part 3](/2026-12-09-turning-neovim-into-an-av-stage-console-part-3/).
+With both SuperCollider and TidalCycles talking cleanly inside Neovim, the next logical thing was letting Neovim talk to the rest of the room over OSC. Coming up in part 3.
