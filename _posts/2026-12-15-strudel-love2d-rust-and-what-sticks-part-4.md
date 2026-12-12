@@ -44,4 +44,4 @@ Testing out agentic development on a config I actually care about—with my hand
 
 There are still two bigger pieces waiting for when I have the mindspace to write them properly: the full post-mortem on working with agentic models on the config (what worked, what broke, and why that tight leash mattered), and what happens when you take this setup out of the dotfiles repo and into live sets.
 
-*(Series: [Part 1](/2026-12-10-nuking-my-vimrc-for-nvim-gemini-part-1/) · [Part 2](/2026-12-11-supercollider-tidalcycles-and-keybinding-hygiene-part-2/) · [Part 3](/2026-12-12-turning-neovim-into-an-av-stage-console-part-3/) · Part 4)*
+*(Series: [Part 1](/2026-12-10-nuking-my-vimrc-for-nvim-part-1/) · [Part 2](/2026-12-11-supercollider-tidalcycles-and-keybinding-hygiene-part-2/) · [Part 3](/2026-12-13-turning-neovim-into-an-av-stage-console-part-3/) · Part 4)*
